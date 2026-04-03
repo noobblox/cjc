@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meal Plans | Juice Point + Curry Point + Chai Point</title>
+    <meta
+      name="description"
+      content="Select pickup or delivery meal plans from Juice Point + Curry Point + Chai Point and add them to cart."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="meal-plans">
+    <div class="mode-modal" data-mode-modal>
+      <div class="mode-backdrop" data-close-modal></div>
+      <div class="mode-dialog" role="dialog" aria-modal="true" aria-labelledby="mode-title">
+        <p class="modal-kicker">Choose Fulfillment</p>
+        <h2 id="mode-title">Meal plan for pickup or delivery?</h2>
+        <p class="modal-text">Meal plan pricing changes with the fulfillment mode, so choose the one that fits best. You can still switch later.</p>
+        <div class="modal-options" role="group" aria-label="Order type">
+          <button class="mode-option" type="button" data-mode-choice="pickup">
+            <span class="mode-option-title">Pickup</span>
+            <span class="mode-option-copy">Lower plan pricing and quick store pickup</span>
+          </button>
+          <button class="mode-option" type="button" data-mode-choice="delivery">
+            <span class="mode-option-title">Delivery</span>
+            <span class="mode-option-copy">Delivered weekday plans with address coordination</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand-lockup" href="./index.html" aria-label="Juice Point Curry Point Chai Point home">
+          <img class="brand-logo" src="./logo.png" alt="Juice Point Curry Point Chai Point logo" />
+          <span class="brand-text">Juice Point + Curry Point + Chai Point</span>
+        </a>
+        <div class="header-actions">
+          <div class="order-toggle" role="group" aria-label="Fulfillment type">
+            <button class="toggle-option is-active" type="button" data-mode-choice="pickup">Pickup</button>
+            <button class="toggle-option" type="button" data-mode-choice="delivery">Delivery</button>
+          </div>
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a href="./index.html">Home</a>
+            <a href="./menu.html">Menu</a>
+            <a href="./rewards.html">Rewards</a>
+            <a class="cart-link" href="./cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="section-panel">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">Meal Plan Service</p>
+              <h1>Weekday plans for people who want consistency.</h1>
+            </div>
+            <span class="service-chip" data-mode-chip>Pickup available now</span>
+          </div>
+          <p class="lede">
+            Choose weekly or four-week plans, vegetarian or non-vegetarian, with or without rice and roti. The page updates plan prices and notes based on whether you are ordering pickup or delivery.
+          </p>
+          <div class="points-banner">
+            <article class="reward-card">
+              <p class="mini-label">How It Works</p>
+              <h3 data-mode-plan-heading>Pickup plans keep weekday meals easy.</h3>
+              <p data-mode-plan-note>Pickup plans are prepared for weekday pickup and help regulars settle into a routine.</p>
+            </article>
+            <article class="reward-metric">
+              <p class="mini-label">Delivery Meal Plan Note</p>
+              <h3>WhatsApp support available</h3>
+              <p>Delivery plan descriptions on the storefront ask customers to include their name, phone number, and address in special requests. WhatsApp: 647-493-2282.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="menu-page-layout">
+          <div class="catalog">
+            <section class="catalog-section">
+              <div class="section-intro">
+                <div>
+                  <p class="eyebrow">Available Plans</p>
+                  <h2 data-plan-section-title>Pickup meal plans</h2>
+                </div>
+                <div class="mode-filter" role="group" aria-label="Meal plan filter">
+                  <button class="chip-button is-active" type="button" data-plan-filter="pickup">Pickup Plans</button>
+                  <button class="chip-button" type="button" data-plan-filter="delivery">Delivery Plans</button>
+                </div>
+              </div>
+              <div class="meal-plan-grid" data-meal-plan-root></div>
+            </section>
+          </div>
+
+          <aside class="summary-card">
+            <p class="card-label">Meal Plan Cart</p>
+            <h3>Bundle a plan with your regular order if you want.</h3>
+            <div class="summary-list" data-mini-cart></div>
+            <div class="card-actions">
+              <a class="button button-solid" href="./cart.html">Review Cart</a>
+              <a class="button button-ghost" href="./menu.html">Add Menu Items</a>
+            </div>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div>
+            <p class="mini-label">Routine Friendly</p>
+            <p>Weekly and four-week plan options are both available.</p>
+          </div>
+          <div>
+            <p class="mini-label">Fulfillment</p>
+            <p>Pickup and delivery each have their own pricing.</p>
+          </div>
+          <div>
+            <p class="mini-label">Rewards</p>
+            <p>Keep points top of mind with the <a href="./rewards.html">rewards page</a>.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

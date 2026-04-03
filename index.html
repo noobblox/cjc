@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juice Point + Curry Point + Chai Point | Scarborough</title>
+    <meta
+      name="description"
+      content="Multi-page ordering website for Juice Point + Curry Point + Chai Point with pickup, delivery, meal plans, rewards, and cart checkout."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="mode-modal" data-mode-modal>
+      <div class="mode-backdrop" data-close-modal></div>
+      <div class="mode-dialog" role="dialog" aria-modal="true" aria-labelledby="mode-title">
+        <p class="modal-kicker">Start Your Order</p>
+        <h2 id="mode-title">Would you like pickup or delivery?</h2>
+        <p class="modal-text">
+          Choose how you want your order to arrive. You can switch any time from the always-visible toggle in the header.
+        </p>
+        <div class="modal-options" role="group" aria-label="Order type">
+          <button class="mode-option" type="button" data-mode-choice="pickup">
+            <span class="mode-option-title">Pickup</span>
+            <span class="mode-option-copy">Ready in about 20 minutes</span>
+          </button>
+          <button class="mode-option" type="button" data-mode-choice="delivery">
+            <span class="mode-option-title">Delivery</span>
+            <span class="mode-option-copy">Hot meal to your door in about 30 minutes</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-shell">
+      <div class="promo-strip">
+        <p><strong>Open daily 11:00 AM to 10:00 PM.</strong> Everyday menu, weekly meal plans, and points worth coming back for.</p>
+        <a class="nav-cta" href="./rewards.html">See Rewards</a>
+      </div>
+
+      <header class="site-header">
+        <a class="brand-lockup" href="./index.html" aria-label="Juice Point Curry Point Chai Point home">
+          <img class="brand-logo" src="./logo.png" alt="Juice Point Curry Point Chai Point logo" />
+          <span class="brand-text">Juice Point + Curry Point + Chai Point</span>
+        </a>
+        <div class="header-actions">
+          <div class="order-toggle" role="group" aria-label="Fulfillment type">
+            <button class="toggle-option is-active" type="button" data-mode-choice="pickup">Pickup</button>
+            <button class="toggle-option" type="button" data-mode-choice="delivery">Delivery</button>
+          </div>
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a href="./menu.html">Menu</a>
+            <a href="./meal-plans.html">Meal Plans</a>
+            <a href="./rewards.html">Rewards</a>
+            <a class="cart-link" href="./cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="hero-status">
+              <div>
+                <p class="eyebrow">Scarborough Kitchen</p>
+                <h1>Fresh juices, homestyle curries, chai, and meal plans.</h1>
+              </div>
+              <span class="service-chip" data-mode-chip>Pickup available now</span>
+            </div>
+            <p class="lede">
+              Order the full everyday menu, subscribe to weekday meal plans, and keep stacking loyalty value across repeat visits. The site keeps pickup or delivery front and center the whole way through.
+            </p>
+            <div class="brand-quote">
+              <span>EAT</span>
+              <span>DRINK</span>
+              <span>RELAX</span>
+            </div>
+            <div class="hero-rewards-panel">
+              <div class="hero-rewards-header">
+                <div>
+                  <p class="card-label">Reward Redemptions</p>
+                  <h3>Use points on everyday favorites.</h3>
+                </div>
+                <a class="button button-ghost" href="./rewards.html">See All Rewards</a>
+              </div>
+              <div class="hero-rewards-grid">
+                <article class="reward-option-card">
+                  <p class="mini-label">200 Points</p>
+                  <h4>Chai</h4>
+                  <p>Valid for select items with no expiration shown in the sample rewards view.</p>
+                </article>
+                <article class="reward-option-card">
+                  <p class="mini-label">500 Points</p>
+                  <h4>8 Oz Curry</h4>
+                  <p>Compact redemption option for regulars building points from menu orders.</p>
+                </article>
+                <article class="reward-option-card">
+                  <p class="mini-label">1,000 Points</p>
+                  <h4>Large Juice</h4>
+                  <p>A higher-value reward tier for guests returning for fresh juice orders.</p>
+                </article>
+                <article class="reward-option-card">
+                  <p class="mini-label">Plan Reward</p>
+                  <h4>Veg Curry Plan</h4>
+                  <p>Plan-style reward options can be featured too, so loyalty feels substantial.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-nav-panel">
+              <div class="hero-nav-header">
+                <div>
+                  <p class="card-label">Start Here</p>
+                  <h3>Choose what you want to do.</h3>
+                </div>
+                <span class="mode-pill" data-checkout-mode>Pickup checkout</span>
+              </div>
+
+              <div class="hero-nav-grid">
+                <a class="hero-link-card" href="./menu.html">
+                  <span class="mini-label">Everyday Ordering</span>
+                  <strong data-primary-cta>Order Pickup Menu</strong>
+                  <span>Explore the full daily menu of juices, curries, chai, and bubble tea.</span>
+                </a>
+                <a class="hero-link-card" href="./meal-plans.html">
+                  <span class="mini-label">Meal Plans</span>
+                  <strong>Browse Meal Plans</strong>
+                  <span>Compare weekly and four-week pickup or delivery plans.</span>
+                </a>
+                <a class="hero-link-card" href="./rewards.html">
+                  <span class="mini-label">Rewards</span>
+                  <strong>Rewards Program</strong>
+                  <span>See how points encourage the next order and repeat visits.</span>
+                </a>
+              </div>
+
+              <div class="hero-toggle-card">
+                <div>
+                  <p class="mini-label">Fulfillment</p>
+                  <h4>Switch between pickup and delivery any time.</h4>
+                </div>
+                <div class="order-toggle order-toggle-panel" role="group" aria-label="Hero fulfillment type">
+                  <button class="toggle-option is-active" type="button" data-mode-choice="pickup">Pickup</button>
+                  <button class="toggle-option" type="button" data-mode-choice="delivery">Delivery</button>
+                </div>
+              </div>
+            </div>
+            <div class="hero-card">
+              <p class="card-label">Order Window</p>
+              <div class="service-row">
+                <span data-mode-label>Pickup</span>
+                <span data-mode-time>Ready in 20 minutes</span>
+              </div>
+              <div class="service-row">
+                <span>Store Hours</span>
+                <span>11:00 AM - 10:00 PM</span>
+              </div>
+              <div class="service-row">
+                <span>Delivery Fee</span>
+                <span>$4.99 to $8.99</span>
+              </div>
+              <div class="service-divider"></div>
+              <p class="supporting-copy" data-mode-note>
+                Pickup is usually ready in about 20 minutes from the kitchen.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-stack">
+          <section class="section-panel compact-panel">
+            <div class="highlights">
+              <article class="highlight-card">
+                <p class="card-label">Everyday Menu</p>
+                <h3>Everything available daily</h3>
+                <p>
+                  Juices, curries, combo meals, bowls, naan, chai, coffee, bubble tea, and more all stay orderable every day for pickup or delivery.
+                </p>
+                <div class="card-actions">
+                  <a class="button button-ghost" href="./menu.html">Explore Menu</a>
+                </div>
+              </article>
+              <article class="highlight-card">
+                <p class="card-label">Meal Plan</p>
+                <h3>Weekday plans built for routine</h3>
+                <p>
+                  Choose weekly or four-week vegetarian and non-vegetarian plans, with pickup or delivery pricing shown clearly.
+                </p>
+                <div class="card-actions">
+                  <a class="button button-ghost" href="./meal-plans.html">See Plans</a>
+                </div>
+              </article>
+              <article class="highlight-card">
+                <p class="card-label">Rewards</p>
+                <h3>Points that invite the next visit</h3>
+                <p>
+                  Keep rewards visible, earn on eligible orders, and redeem toward future purchases so repeat visits feel worthwhile.
+                </p>
+                <div class="card-actions">
+                  <a class="button button-ghost" href="./rewards.html">View Rewards</a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="section-panel">
+            <div class="section-intro">
+              <div>
+                <p class="eyebrow">Built Around Real Store Functions</p>
+                <h2>Three flows, one ordering experience.</h2>
+              </div>
+              <p>Switch between pickup and delivery, add from any page, and carry your cart all the way to checkout.</p>
+            </div>
+            <div class="features-grid">
+              <article class="feature-card">
+                <p class="mini-label">Order Fast</p>
+                <h3>Menu-first ordering</h3>
+                <p>Add everyday favorites like ABC Juice, chicken curry, rice combos, chai, and bubble tea into a shared cart.</p>
+              </article>
+              <article class="feature-card">
+                <p class="mini-label">Plan Ahead</p>
+                <h3>Meal plans by fulfillment type</h3>
+                <p>The meal plan page adapts to your mode so pickup and delivery plans stay easy to compare.</p>
+              </article>
+              <article class="feature-card">
+                <p class="mini-label">Come Back Again</p>
+                <h3>Rewards made visible</h3>
+                <p>Rewards messaging stays prominent throughout the experience so guests understand there is value in returning.</p>
+              </article>
+            </div>
+          </section>
+
+          <div class="story-block">
+            <section class="story-panel">
+              <p class="eyebrow">About The Brand</p>
+              <h2>Three moods, one kitchen.</h2>
+              <p>
+                Juice Point brings freshness, Curry Point brings comfort, and Chai Point brings pause. The site keeps that identity but shifts the structure into a cleaner, more useful multi-page ordering experience.
+              </p>
+              <div class="info-grid">
+                <article class="info-card">
+                  <p class="mini-label">Location</p>
+                  <h3>Scarborough</h3>
+                  <p>8 Glen Watford Dr Unit G12, Scarborough, ON M1S 2C1</p>
+                </article>
+                <article class="info-card">
+                  <p class="mini-label">Contact</p>
+                  <h3>(416) 298-9998</h3>
+                  <p>info@juiceandcurrypoint.com</p>
+                </article>
+                <article class="info-card">
+                  <p class="mini-label">Meal Plan Help</p>
+                  <h3>WhatsApp</h3>
+                  <p>647-493-2282 for delivery plan coordination.</p>
+                </article>
+              </div>
+            </section>
+            <aside class="quote-panel">
+              <p>"Eat. Drink. Relax."</p>
+            </aside>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div>
+            <p class="mini-label">Juice Point + Curry Point + Chai Point</p>
+            <p>Pickup and delivery available across Scarborough with everyday menu ordering and weekday meal plan options.</p>
+          </div>
+          <div>
+            <p class="mini-label">Explore</p>
+            <p><a href="./menu.html">Menu</a> / <a href="./meal-plans.html">Meal Plans</a> / <a href="./rewards.html">Rewards</a></p>
+          </div>
+          <div>
+            <p class="mini-label">Visit</p>
+            <p>8 Glen Watford Dr Unit G12, Scarborough, ON M1S 2C1</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

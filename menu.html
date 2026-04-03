@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Everyday Menu | Juice Point + Curry Point + Chai Point</title>
+    <meta
+      name="description"
+      content="Order the full everyday menu from Juice Point + Curry Point + Chai Point for pickup or delivery."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="menu">
+    <div class="mode-modal" data-mode-modal>
+      <div class="mode-backdrop" data-close-modal></div>
+      <div class="mode-dialog" role="dialog" aria-modal="true" aria-labelledby="mode-title">
+        <p class="modal-kicker">Start Your Order</p>
+        <h2 id="mode-title">Would you like pickup or delivery?</h2>
+        <p class="modal-text">Choose your fulfillment mode first, then build your order. You can switch again from the header at any time.</p>
+        <div class="modal-options" role="group" aria-label="Order type">
+          <button class="mode-option" type="button" data-mode-choice="pickup">
+            <span class="mode-option-title">Pickup</span>
+            <span class="mode-option-copy">Ready in about 20 minutes</span>
+          </button>
+          <button class="mode-option" type="button" data-mode-choice="delivery">
+            <span class="mode-option-title">Delivery</span>
+            <span class="mode-option-copy">Hot meal to your door in about 30 minutes</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand-lockup" href="./index.html" aria-label="Juice Point Curry Point Chai Point home">
+          <img class="brand-logo" src="./logo.png" alt="Juice Point Curry Point Chai Point logo" />
+          <span class="brand-text">Juice Point + Curry Point + Chai Point</span>
+        </a>
+        <div class="header-actions">
+          <div class="order-toggle" role="group" aria-label="Fulfillment type">
+            <button class="toggle-option is-active" type="button" data-mode-choice="pickup">Pickup</button>
+            <button class="toggle-option" type="button" data-mode-choice="delivery">Delivery</button>
+          </div>
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a href="./index.html">Home</a>
+            <a href="./meal-plans.html">Meal Plans</a>
+            <a href="./rewards.html">Rewards</a>
+            <a class="cart-link" href="./cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="section-panel">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">Everyday Menu</p>
+              <h1>Everything on the core menu, every day.</h1>
+            </div>
+            <div>
+              <span class="service-chip" data-mode-chip>Pickup available now</span>
+              <p class="supporting-copy" data-mode-note>Pickup is usually ready in about 20 minutes from the kitchen.</p>
+            </div>
+          </div>
+          <p class="lede">
+            This page gathers the everyday categories people expect to order regularly. Add what you want, keep switching between pickup and delivery if needed, and head straight to checkout.
+          </p>
+          <div class="subnav">
+            <a href="#juices">Juices</a>
+            <a href="#combos">Combos</a>
+            <a href="#curries">Curries</a>
+            <a href="#drinks">Chai and Drinks</a>
+          </div>
+        </section>
+
+        <section class="menu-page-layout">
+          <div class="catalog" data-menu-root></div>
+          <aside class="summary-card">
+            <p class="card-label">Order Summary</p>
+            <h3>Your cart follows you across pages.</h3>
+            <div class="summary-list" data-mini-cart></div>
+            <div class="card-actions">
+              <a class="button button-solid" href="./cart.html">Go To Cart</a>
+              <button class="button button-ghost" type="button" data-open-mode-modal>Change Pickup or Delivery</button>
+            </div>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div>
+            <p class="mini-label">Daily Ordering</p>
+            <p>Pickup and delivery both support the full menu.</p>
+          </div>
+          <div>
+            <p class="mini-label">Next Step</p>
+            <p><a href="./meal-plans.html">Browse meal plans</a> if you want a routine weekday option.</p>
+          </div>
+          <div>
+            <p class="mini-label">Rewards</p>
+            <p><a href="./rewards.html">See points details</a> before you check out.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rewards | Juice Point + Curry Point + Chai Point</title>
+    <meta
+      name="description"
+      content="See the rewards story for Juice Point + Curry Point + Chai Point and why repeat visits are worth it."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="rewards">
+    <div class="mode-modal" data-mode-modal>
+      <div class="mode-backdrop" data-close-modal></div>
+      <div class="mode-dialog" role="dialog" aria-modal="true" aria-labelledby="mode-title">
+        <p class="modal-kicker">Start With Your Order Mode</p>
+        <h2 id="mode-title">Pickup or delivery today?</h2>
+        <p class="modal-text">Rewards matter most when the ordering path is clear, so choose your mode first and keep earning toward your next visit.</p>
+        <div class="modal-options" role="group" aria-label="Order type">
+          <button class="mode-option" type="button" data-mode-choice="pickup">
+            <span class="mode-option-title">Pickup</span>
+            <span class="mode-option-copy">Fast repeat visits and easy point building</span>
+          </button>
+          <button class="mode-option" type="button" data-mode-choice="delivery">
+            <span class="mode-option-title">Delivery</span>
+            <span class="mode-option-copy">Stay at home and keep eligible orders moving</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand-lockup" href="./index.html" aria-label="Juice Point Curry Point Chai Point home">
+          <img class="brand-logo" src="./logo.png" alt="Juice Point Curry Point Chai Point logo" />
+          <span class="brand-text">Juice Point + Curry Point + Chai Point</span>
+        </a>
+        <div class="header-actions">
+          <div class="order-toggle" role="group" aria-label="Fulfillment type">
+            <button class="toggle-option is-active" type="button" data-mode-choice="pickup">Pickup</button>
+            <button class="toggle-option" type="button" data-mode-choice="delivery">Delivery</button>
+          </div>
+          <nav class="site-nav" aria-label="Primary navigation">
+            <a href="./index.html">Home</a>
+            <a href="./menu.html">Menu</a>
+            <a href="./meal-plans.html">Meal Plans</a>
+            <a class="cart-link" href="./cart.html">Cart <span class="cart-count" data-cart-count>0</span></a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="section-stack">
+        <section class="section-panel">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">Rewards Program</p>
+              <h1>Give people a reason to return tomorrow.</h1>
+            </div>
+            <span class="service-chip">Loyalty matters</span>
+          </div>
+          <p class="lede">
+            The storefront metadata shows rewards are configured for the main menu, with redemption available up to 10,000 points per transaction. This page makes that value visible and inviting instead of hiding it deep in checkout.
+          </p>
+        </section>
+
+        <section class="points-banner">
+          <article class="reward-card">
+            <p class="mini-label">Why It Works</p>
+            <h2>Keep everyday orders connected to future value.</h2>
+            <p>
+              Regulars coming back for chai, curries, combos, juices, or bubble tea should always feel they are building toward the next order. Rewards messaging becomes a habit cue.
+            </p>
+            <div class="card-actions">
+              <a class="button button-accent" href="./menu.html">Start A Menu Order</a>
+              <a class="button button-ghost" href="./cart.html">View Cart</a>
+            </div>
+          </article>
+          <article class="summary-card">
+            <p class="card-label">Rewards Snapshot</p>
+            <div class="summary-list">
+              <div class="summary-row">
+                <span>Eligible storefront</span>
+                <strong>Main menu orders</strong>
+              </div>
+              <div class="summary-row">
+                <span>Configured earn rate</span>
+                <strong>10x points pace</strong>
+              </div>
+              <div class="summary-row">
+                <span>Max redemption</span>
+                <strong>10,000 points / order</strong>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="reward-grid">
+          <article class="reward-metric">
+            <p class="mini-label">Attract</p>
+            <h3>Show the value early</h3>
+            <p>Put rewards next to ordering CTAs so guests see the upside before they decide where to buy.</p>
+          </article>
+          <article class="reward-metric">
+            <p class="mini-label">Retain</p>
+            <h3>Make points feel tangible</h3>
+            <p>Use concrete redemption messaging and future-order language rather than abstract loyalty copy.</p>
+          </article>
+          <article class="reward-metric">
+            <p class="mini-label">Repeat</p>
+            <h3>Support pickup and delivery</h3>
+            <p>Whichever mode the customer prefers, the site still keeps the return incentive visible.</p>
+          </article>
+        </section>
+
+        <section class="section-panel">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">Suggested Customer Messaging</p>
+              <h2>Simple copy that encourages another order.</h2>
+            </div>
+          </div>
+          <div class="info-grid">
+            <article class="info-card">
+              <h3>Earn on eligible menu orders</h3>
+              <p>Turn daily cravings into points and keep building value each time you order your favorites.</p>
+            </article>
+            <article class="info-card">
+              <h3>Redeem next time</h3>
+              <p>Use saved points toward future menu orders and make repeat visits feel smarter, not just habitual.</p>
+            </article>
+            <article class="info-card">
+              <h3>Stay visible across the site</h3>
+              <p>Rewards should not be a hidden account feature. They should help sell the next visit from homepage to cart.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div>
+            <p class="mini-label">Order Everyday</p>
+            <p><a href="./menu.html">Menu ordering</a> remains the fastest way to drive repeat visits.</p>
+          </div>
+          <div>
+            <p class="mini-label">Plan Ahead</p>
+            <p><a href="./meal-plans.html">Meal plans</a> keep weekday habits strong.</p>
+          </div>
+          <div>
+            <p class="mini-label">Check Out</p>
+            <p><a href="./cart.html">Review your cart</a> when you are ready.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
